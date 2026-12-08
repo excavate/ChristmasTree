@@ -82,7 +82,7 @@ export function Intro({ name, message='愿今夜的星光，落在你身旁。',
   return <section className={'intro '+(closing?'intro-closing':'')} aria-label="圣诞开场动画"
     onClick={()=>{if(ready)finish()}}>
     <canvas ref={canvasRef} aria-hidden="true"/>
-    <div className="intro-brand"><Snowflake size={18}/> AURORA NOËL</div>
+    <div className="intro-brand"><Snowflake size={18}/> Aidan</div>
     <button className="intro-skip" onClick={event=>{event.stopPropagation();finish(true)}}>跳过 <ChevronRight size={15}/></button>
     <div className="intro-copy">
       <Snowflake className="intro-flake" size={36} strokeWidth={.8} aria-hidden="true"/>

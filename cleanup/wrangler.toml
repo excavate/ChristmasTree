@@ -1,4 +1,4 @@
-name = "aurora-noel-cleanup"
+name = "christmastree-cleanup"
 main = "worker.js"
 compatibility_date = "2026-11-01"
 
